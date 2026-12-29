@@ -25,3 +25,4 @@ Spring Boot Item CRUD API with JWT authentication, built, tested and pushed to D
 Demo users: `user/user123`, `admin/admin123`
 
 ## Screenshots
+![GitHub Actions Success](screenshots/github-actions-success.png)
